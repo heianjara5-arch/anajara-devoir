@@ -1,0 +1,98 @@
+body{
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #f3f3f3;
+}
+
+header{
+    background-image: url(cropped-diadema.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    padding-left: 40px;
+}
+
+.logo{
+    width: 150px;
+}
+
+.slogan{
+    font-family: serif;
+    font-style: italic;
+}
+
+nav{
+    background: #f3f3f3;
+    box-shadow: 0px 3px 8px rgba(0, 0, 0, 0, 2);
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 15px;
+    margin: 0;
+}
+
+nav ul li{
+    margin: 0 30px;
+}
+
+nav ul li a::after{
+    content: "";
+    width: 0%;
+    background: red;
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    transition: 0.3s;
+}
+
+nav ul li a:hover::after{
+    width: 100%;
+}
+
+.projets{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 40px;
+}
+
+.card{
+    background: white;
+    width: 300px;
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0, 2);
+    text-align: center;
+}
+
+.card img{
+    width: 100%;
+}
+
+.citation{
+    background: #eaeaea;
+    text-align: center;
+    padding: 40px;
+    margin: 40px;
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0, 2);
+}
+
+.citation h2{
+    font-family: serif;
+    font-style: italic;
+}
+
+button{
+    padding: 10px 25px;
+    border: 1px solid brown;
+    background: white;
+    cursor: pointer;
+}
+
+button:hover{
+    background: brown;
+    color: white;
+}
